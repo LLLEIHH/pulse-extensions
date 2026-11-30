@@ -32,6 +32,31 @@
   ],
   "versions": [
     {
+      "version": "1.1.3",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "ad5b68de9d4f7e2ddde179b24841f67a03ba9690740561bd1d7e5f54868f9f17",
+      "resources": [
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.3/pulse.7zip-1.1.3.pulse-ext",
+        "size": 2278389,
+        "sha256": "cdd0a5ced2dd4635d6c8b83e818e867822c13ace19173d21c86679029a89cd9d"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.3/pulse.7zip-1.1.3.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "c1632be993a0ddc5caf2bdf558f3a6feded93de8d2fa35b55f675eeab65174f1"
+      },
+      "notes": {
+        "zh": "压缩为 zip 的“最大”“极限”级别也改用原生 Rust 引擎：实测提速约 12–97 倍，压缩包最多大 4.4%（664 MB 测试数据多出 5.6 MB）。仅存储、加密、分卷及含只读/隐藏/系统属性文件的压缩仍由 7-Zip 处理；设置 PULSE_ZIP_ENGINE=7z 可关闭。",
+        "en": "Creating zip at maximum and ultra now also uses the native Rust engine: about 12-97x faster in our measurements, archives at most 4.4% larger (5.6 MB on a 664 MB test set). Store-only, encrypted, split archives and sources with read-only/hidden/system files stay with 7-Zip; set PULSE_ZIP_ENGINE=7z to turn it off.",
+        "tw": "壓縮為 zip 的「最大」「極限」等級也改用原生 Rust 引擎：實測加速約 12–97 倍，壓縮檔最多大 4.4%（664 MB 測試資料多出 5.6 MB）。僅儲存、加密、分卷及含唯讀/隱藏/系統屬性檔案的壓縮仍由 7-Zip 處理；設定 PULSE_ZIP_ENGINE=7z 可關閉。"
+      }
+    },
+    {
       "version": "1.1.2",
       "released": "2026-11-30",
       "minPulse": "1.0.60",
