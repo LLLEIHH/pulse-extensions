@@ -21,8 +21,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.20",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.21",
   "versions": [
+    {
+      "version": "1.0.21",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "1e0f41d3e0065af9996b968e6cf0debd57c9ce9e27cde184ff2c44d7e8c56ea6",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.21/pulse.desktop-1.0.21.pulse-ext",
+        "size": 3464503,
+        "sha256": "9ee127e00eade6a6cb6cd21334360a3fd0255ca8549727d1ac5ea93bbcdbddc1"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.21/pulse.desktop-1.0.21.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "5b50624a0ada2f6dbb64f4945ef6d29e0229428e193fe0459662fa0312d3fc19"
+      },
+      "notes": {
+        "zh": "Dock 大更新：新增叠放（Stacks）、神奇效果最小化动画、悬停实时窗口预览、弹簧文件夹（拖文件悬停自动展开，可移动或复制）、把文件拖到 Dock 应用上直接打开、滚轮切换应用窗口，并改用 macOS 风格圆角方形图标；新增液态玻璃卡片材质与视频壁纸；分组支持 Ctrl+Shift+G 新建、拖放到指定位置、锁定、悬停展开已收起分组、Ctrl+F 筛选，以及每日自动布局快照；新增“只显示小组件”模式，设置页改为模式卡片与行图标。修复液态玻璃跟随动态壁纸时实时画面被丢弃、背景停止刷新的问题。",
+        "en": "Big Dock update: Stacks, genie minimize, live window previews on hover, spring-loaded folders (move or copy), drop files on a Dock app to open them, scroll to cycle an app's windows, and macOS-style squircle icons. Adds the Liquid Glass card material and video wallpapers. Groups: Ctrl+Shift+G to create, drop to an exact spot, lock, hover to expand rolled-up groups, Ctrl+F filter, daily layout snapshots. New widgets-only mode; settings use mode cards and row icons. Fixed Liquid Glass over live wallpapers dropping frames so the backdrop stopped updating.",
+        "tw": "Dock 大更新：新增堆疊（Stacks）、神奇效果最小化動畫、懸停即時視窗預覽、彈簧資料夾（拖曳檔案懸停自動展開，可移動或複製）、把檔案拖到 Dock 應用程式上直接開啟、滾輪切換應用程式視窗，並改用 macOS 風格圓角方形圖示；新增液態玻璃卡片材質與影片桌布；群組支援 Ctrl+Shift+G 新建、拖放到指定位置、鎖定、懸停展開已收合群組、Ctrl+F 篩選，以及每日自動版面快照；新增「只顯示小工具」模式，設定頁改為模式卡片與列圖示。修復液態玻璃跟隨動態桌布時即時畫面被丟棄、背景停止更新的問題。"
+      }
+    },
     {
       "version": "1.0.20",
       "released": "2026-11-16",
