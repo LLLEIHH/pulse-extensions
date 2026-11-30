@@ -21,8 +21,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.21",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.22",
   "versions": [
+    {
+      "version": "1.0.22",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "af7376fa7624d8426043d2ed1c0ebe75839373b54a005dcdb9956f05f720501e",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.22/pulse.desktop-1.0.22.pulse-ext",
+        "size": 3464657,
+        "sha256": "2c4cbc7c4c55ff86b0ae100b1a64f6998e50cdcdc4bcf1c2f35b5ee46d948695"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.22/pulse.desktop-1.0.22.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "70b4628c63065afe15f2f93e4d65c7afda04c7be296e066c0dbf55f42b1b3ac8"
+      },
+      "notes": {
+        "zh": "修复 Dock 图标悬停提示的阴影：原来是一块向下偏移的硬边深色圆角矩形，在浅色壁纸上像一条灰色的底边；箭头与气泡分开绘制，接缝处多一道深色线、描边横穿箭头。现在气泡和箭头合成一个整体形状，只填充一次、描边沿箭头走，阴影改为向外渐隐的柔和投影。",
+        "en": "Fixed the Dock tooltip shadow. It was a hard-edged dark slab offset downward, which read as a grey bottom band on light wallpapers; the pointer was filled separately, leaving a dark seam and a hairline across it. The bubble and pointer are now one shape, filled once with the outline following the pointer, over a soft shadow that fades outward.",
+        "tw": "修復 Dock 圖示懸停提示的陰影：原本是一塊向下偏移的硬邊深色圓角矩形，在淺色桌布上像一條灰色底邊；箭頭與氣泡分開繪製，接縫處多一道深色線、描邊橫穿箭頭。現在氣泡與箭頭合成一個整體形狀，只填充一次、描邊沿箭頭走，陰影改為向外漸隱的柔和投影。"
+      }
+    },
     {
       "version": "1.0.21",
       "released": "2026-11-30",
