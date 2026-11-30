@@ -32,6 +32,31 @@
   ],
   "versions": [
     {
+      "version": "1.1.5",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "4dc16eac30fa3de5361aaa03517453192987c32b0c2ecb7dc99d1fc0e6ae6ea1",
+      "resources": [
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.5/pulse.7zip-1.1.5.pulse-ext",
+        "size": 2392870,
+        "sha256": "9cf864eb510a18a1f07b1faeb9b4fd7c8ad0a44bd5c444fdc6d7edc19dedf5ad"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.5/pulse.7zip-1.1.5.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "0810abfda3dbf5439d6146eaf9ccbfd1a7b4d670c866417a39a7d81bc6c74a4c"
+      },
+      "notes": {
+        "zh": "更多操作换用原生 Rust 引擎（结果与 7-Zip 一致，异常情况仍交给 7-Zip）：解压 .tar/.tgz 一次读完、不再生成临时 tar，提速约 2.5–3 倍；压缩为 tar.gz 多核压缩，代码目录标准级别提速 28 倍、最高级别 142 倍；校验和（CRC32/SHA-1/SHA-256）提速 5–6 倍；7z、rar 等格式解压时小文件改为多线程写盘，大量小文件提速约 1.7 倍。可用 PULSE_UNZIP_ENGINE=7z、PULSE_ZIP_ENGINE=7z、PULSE_7Z_SINK=0、PULSE_HASH_ENGINE=cpp 分别关闭。",
+        "en": "More work moves to the native Rust engine (same results as 7-Zip, which still takes every unusual case): extracting .tar/.tgz reads the archive once with no temporary tar, about 2.5-3x faster; creating tar.gz compresses on every core, 28x faster at normal and 142x at maximum on a source tree; checksums (CRC32/SHA-1/SHA-256) 5-6x faster; extracting 7z, rar and other formats writes small files on several threads, about 1.7x faster on many small files. PULSE_UNZIP_ENGINE=7z, PULSE_ZIP_ENGINE=7z, PULSE_7Z_SINK=0 and PULSE_HASH_ENGINE=cpp turn each part off.",
+        "tw": "更多操作改用原生 Rust 引擎（結果與 7-Zip 一致，異常情況仍交給 7-Zip）：解壓 .tar/.tgz 一次讀完、不再產生暫存 tar，加速約 2.5–3 倍；壓縮為 tar.gz 多核壓縮，程式碼目錄標準等級加速 28 倍、最高等級 142 倍；校驗和（CRC32/SHA-1/SHA-256）加速 5–6 倍；7z、rar 等格式解壓時小檔案改為多執行緒寫入，大量小檔案加速約 1.7 倍。可用 PULSE_UNZIP_ENGINE=7z、PULSE_ZIP_ENGINE=7z、PULSE_7Z_SINK=0、PULSE_HASH_ENGINE=cpp 分別關閉。"
+      }
+    },
+    {
       "version": "1.1.4",
       "released": "2026-11-30",
       "minPulse": "1.0.60",
