@@ -32,6 +32,31 @@
   ],
   "versions": [
     {
+      "version": "1.1.4",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "fee878773699f063fbd13d06ea0431edcce2aabdd34e315959a934028cd5abdf",
+      "resources": [
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.4/pulse.7zip-1.1.4.pulse-ext",
+        "size": 2278512,
+        "sha256": "262d93deb372864eb3c7038e44122e26fad9f4f0012bd9eb61034d9c7ba6f7a5"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.4/pulse.7zip-1.1.4.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "6fd40ee2c070ff53fbdf95d69d8d1550fb011bb90902a06448b455f1d72d2391"
+      },
+      "notes": {
+        "zh": "压缩为 zip 时，含只读/隐藏/系统属性文件的来源也改用原生 Rust 引擎，并原样保留这些属性（与 7-Zip 写法一致）：全只读的 3862 个文件 79 MB 测试提速 7.3 倍。现在仅存储、加密、分卷压缩仍由 7-Zip 处理；设置 PULSE_ZIP_ENGINE=7z 可关闭。",
+        "en": "Creating zip from sources with read-only/hidden/system files now also uses the native Rust engine and keeps those attributes, written the same way 7-Zip writes them: 7.3x faster on a 3862-file, 79 MB all read-only test set. Only store-only, encrypted and split archives stay with 7-Zip; set PULSE_ZIP_ENGINE=7z to turn it off.",
+        "tw": "壓縮為 zip 時，含唯讀/隱藏/系統屬性檔案的來源也改用原生 Rust 引擎，並原樣保留這些屬性（與 7-Zip 寫法一致）：全唯讀的 3862 個檔案 79 MB 測試加速 7.3 倍。現在僅儲存、加密、分卷壓縮仍由 7-Zip 處理；設定 PULSE_ZIP_ENGINE=7z 可關閉。"
+      }
+    },
+    {
       "version": "1.1.3",
       "released": "2026-11-30",
       "minPulse": "1.0.60",
