@@ -21,8 +21,39 @@
     "color": "#2563EB"
   },
   "license": "MIT",
-  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.22",
+  "source": "https://github.com/jimmgreen/pulse-extensions/releases/tag/pulse.desktop-1.0.23",
   "versions": [
+    {
+      "version": "1.0.23",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "376cdb26f5a9c1485a7757d6d4b4677fa1db2935446b3e40dc301485c44dc652",
+      "resources": [
+        "settings.own",
+        "files.readDirectory",
+        "files.watchDirectory",
+        "files.open",
+        "operations.own",
+        "files.transferToDirectory",
+        "files.transferFromDirectory"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.23/pulse.desktop-1.0.23.pulse-ext",
+        "size": 3465756,
+        "sha256": "3bbb22cd6b97a6387b5b59e4df1fc14d7910d9160fa070a2ab8db3db00a81336"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.desktop-1.0.23/pulse.desktop-1.0.23.pulse-ext.sig.json",
+        "size": 930,
+        "sha256": "88c743c4ad473099debd3671fc133dfdef86737e39951386bf78897c4c7b8bc5"
+      },
+      "notes": {
+        "zh": "修复三个问题：从 Dock 或桌面激活一个最小化的最大化窗口（如 GTJ2026）时，窗口闪一下后变成小窗口——原来连发了两次“还原”，第二次把刚恢复最大化的窗口又还原成普通大小，现在只发一次。网格里的文件“复制 / 剪切”放进剪贴板的只是路径文字，资源管理器里粘贴不出来；现在和资源管理器一样复制文件本身，并支持 Ctrl+C / Ctrl+X（“复制路径”和 Ctrl+Shift+C 仍复制文字）。网格里的文件夹没有悬停预览；现在文件夹和文件一样有悬停预览，空格 / 快速查看也会在 Pulse 预览中显示文件夹内容。",
+        "en": "Activating a minimized maximized window (e.g. GTJ2026) no longer drops it to a small window: only one restore request is sent now. Copy / Cut on grid items now put the files themselves on the clipboard, so Explorer can paste them; Ctrl+C / Ctrl+X added (Copy path and Ctrl+Shift+C still copy text). Grid folders now get hover preview, and Space / Quick Look shows their contents in Pulse's preview.",
+        "tw": "修復三個問題：從 Dock 或桌面啟用一個最小化的最大化視窗（如 GTJ2026）時，視窗閃一下後變成小視窗——原本連送兩次「還原」，第二次把剛恢復最大化的視窗又還原成一般大小，現在只送一次。格狀檢視中的檔案「複製 / 剪下」放進剪貼簿的只是路徑文字，檔案總管裡貼不出來；現在和檔案總管一樣複製檔案本身，並支援 Ctrl+C / Ctrl+X（「複製路徑」與 Ctrl+Shift+C 仍複製文字）。格狀檢視中的資料夾沒有懸停預覽；現在資料夾和檔案一樣有懸停預覽，空白鍵 / 快速查看也會在 Pulse 預覽中顯示資料夾內容。"
+      }
+    },
     {
       "version": "1.0.22",
       "released": "2026-11-30",
