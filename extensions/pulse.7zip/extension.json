@@ -32,6 +32,31 @@
   ],
   "versions": [
     {
+      "version": "1.1.2",
+      "released": "2026-11-30",
+      "minPulse": "1.0.60",
+      "sdkPreview": 3,
+      "manifestSha256": "948a009e03287fa8692b76f4f0bd030d521d87d4cdad4dace9d783b588b17c3e",
+      "resources": [
+        "settings.own"
+      ],
+      "package": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.2/pulse.7zip-1.1.2.pulse-ext",
+        "size": 2278373,
+        "sha256": "176e2cbc5f3f49ea5cf81809d74cfc5313bc5a7a9433aca221fd319d0c3c6c17"
+      },
+      "signature": {
+        "url": "https://github.com/jimmgreen/pulse-extensions/releases/download/pulse.7zip-1.1.2/pulse.7zip-1.1.2.pulse-ext.sig.json",
+        "size": 936,
+        "sha256": "bac7e12d2c1f9202ac1d885ca663952455f688c067bd1bb4f36504a53f475aec"
+      },
+      "notes": {
+        "zh": "ZIP 解压与压缩改用原生 Rust 引擎（多核并行）：解压提速约 2.4–5.8 倍，压缩为 zip（最快/快速/标准级别）提速约 5–29 倍；结果与 7-Zip 一致（37+20 项对照测试）。加密、分卷、仅存储、最大/极限压缩、其他格式及损坏文件仍由 7-Zip 处理；设置环境变量 PULSE_UNZIP_ENGINE=7z / PULSE_ZIP_ENGINE=7z 可关闭。",
+        "en": "ZIP extraction and creation now use a native multi-core Rust engine: extraction about 2.4-5.8x faster, creating zip (fastest/fast/normal) about 5-29x faster, with results matching 7-Zip (37 + 20 parity cases). Encrypted, split, store-only, maximum/ultra, other formats and damaged archives stay with 7-Zip; set PULSE_UNZIP_ENGINE=7z / PULSE_ZIP_ENGINE=7z to turn it off.",
+        "tw": "ZIP 解壓與壓縮改用原生 Rust 引擎（多核心平行）：解壓加速約 2.4–5.8 倍，壓縮為 zip（最快/快速/標準等級）加速約 5–29 倍；結果與 7-Zip 一致（37+20 項對照測試）。加密、分卷、僅儲存、最大/極限壓縮、其他格式及損毀檔案仍由 7-Zip 處理；設定環境變數 PULSE_UNZIP_ENGINE=7z / PULSE_ZIP_ENGINE=7z 可關閉。"
+      }
+    },
+    {
       "version": "1.1.1",
       "released": "2026-11-27",
       "minPulse": "1.0.60",
